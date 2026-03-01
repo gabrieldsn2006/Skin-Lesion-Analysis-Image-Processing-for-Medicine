@@ -1,0 +1,8 @@
+isic_id,attribution,copyright_license,age_approx,anatom_site_general,anatom_site_special,clin_size_long_diam_mm,concomitant_biopsy,diagnosis_1,diagnosis_2,diagnosis_3,diagnosis_confirm_type,family_hx_mm,image_type,melanocytic,personal_hx_mm,sex
+ISIC_0000043,Anonymous,CC-0,35,lower extremity,oral or genital,,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,,dermoscopic,True,,male
+ISIC_0000139,Anonymous,CC-0,,,,,True,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",histopathology,,dermoscopic,True,,
+ISIC_0000161,Anonymous,CC-0,45,anterior torso,,,True,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",histopathology,,dermoscopic,True,,male
+ISIC_0000169,Anonymous,CC-0,70,upper extremity,,,True,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",histopathology,,dermoscopic,True,,male
+ISIC_0000292,Anonymous,CC-0,85,head/neck,,,True,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",histopathology,,dermoscopic,True,,female
+ISIC_0000518,Anonymous,CC-0,,upper extremity,,,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,histopathology,,dermoscopic,True,,
+ISIC_0010006,Anonymous,CC-0,45,posterior torso,,10.00,False,Benign,Benign melanocytic proliferations,Nevus,single image expert consensus,False,dermoscopic,True,False,male

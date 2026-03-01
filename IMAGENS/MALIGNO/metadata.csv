@@ -1,0 +1,9 @@
+isic_id,attribution,copyright_license,age_approx,anatom_site_general,clin_size_long_diam_mm,concomitant_biopsy,dermoscopic_type,diagnosis_1,diagnosis_2,diagnosis_3,diagnosis_4,diagnosis_confirm_type,family_hx_mm,image_type,lesion_id,melanocytic,patient_id,personal_hx_mm,sex
+ISIC_0000284,Anonymous,CC-0,80,head/neck,,True,,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,,True,,,male
+ISIC_0000552,Anonymous,CC-0,,,,True,,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,,True,,,
+ISIC_0001103,Anonymous,CC-0,80,upper extremity,,True,,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,,True,,,male
+ISIC_0001140,Anonymous,CC-0,50,lower extremity,,True,,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,,True,,,female
+ISIC_0010295,Anonymous,CC-0,35,lower extremity,9.00,True,,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,False,dermoscopic,,True,,False,female
+ISIC_0011268,Anonymous,CC-0,85,posterior torso,10.00,True,,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,"Melanoma Invasive, Superficial spreading",histopathology,False,dermoscopic,,True,,True,male
+ISIC_0011729,Anonymous,CC-0,65,posterior torso,,True,contact non-polarized,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,IL_1897538,True,IP_2432412,,male
+ISIC_0011929,Anonymous,CC-0,65,upper extremity,,True,contact non-polarized,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,,dermoscopic,IL_7185147,True,IP_6916514,,male

@@ -1,0 +1,13 @@
+isic_id,attribution,copyright_license,age_approx,anatom_site_general,concomitant_biopsy,diagnosis_1,diagnosis_2,diagnosis_3,diagnosis_4,diagnosis_5,image_type,melanocytic,sex
+ISIC_0000019,Anonymous,CC-0,30,posterior torso,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, Atypical, Dysplastic, or Clark","Nevus, Dysplastic",dermoscopic,True,female
+ISIC_0000038,Anonymous,CC-0,40,posterior torso,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, Atypical, Dysplastic, or Clark","Nevus, Dysplastic",dermoscopic,True,female
+ISIC_0000066,Anonymous,CC-0,55,posterior torso,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, Atypical, Dysplastic, or Clark","Nevus, Dysplastic",dermoscopic,True,female
+ISIC_0000083,Anonymous,CC-0,,,False,Benign,Benign melanocytic proliferations,Nevus,,,dermoscopic,True,
+ISIC_0000103,Anonymous,CC-0,,,False,Benign,Benign melanocytic proliferations,Nevus,,,dermoscopic,True,
+ISIC_0000128,Anonymous,CC-0,,,False,Benign,Benign melanocytic proliferations,Nevus,,,dermoscopic,True,
+ISIC_0000182,Anonymous,CC-0,45,anterior torso,False,Benign,Benign melanocytic proliferations,Nevus,,,dermoscopic,True,male
+ISIC_0000198,Anonymous,CC-0,65,lower extremity,False,Benign,Benign melanocytic proliferations,Nevus,Blue nevus,,dermoscopic,True,male
+ISIC_0000199,Anonymous,CC-0,20,upper extremity,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, Spitz",,dermoscopic,True,male
+ISIC_0000211,Anonymous,CC-0,30,upper extremity,False,Benign,Benign melanocytic proliferations,Nevus,,,dermoscopic,True,female
+ISIC_0000379,Anonymous,CC-0,,,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, Atypical, Dysplastic, or Clark","Nevus, Clark",dermoscopic,True,
+ISIC_0000501,Anonymous,CC-0,,anterior torso,False,Benign,Benign melanocytic proliferations,Nevus,"Nevus, NOS, Compound",,dermoscopic,True,

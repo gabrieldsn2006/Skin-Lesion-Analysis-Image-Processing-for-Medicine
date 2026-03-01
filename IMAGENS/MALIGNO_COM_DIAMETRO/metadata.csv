@@ -1,0 +1,15 @@
+isic_id,attribution,copyright_license,age_approx,anatom_site_general,clin_size_long_diam_mm,concomitant_biopsy,diagnosis_1,diagnosis_2,diagnosis_3,diagnosis_4,diagnosis_confirm_type,family_hx_mm,image_type,melanocytic,personal_hx_mm,sex
+ISIC_0009882,Anonymous,CC-0,60,upper extremity,5.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,,histopathology,True,dermoscopic,True,True,female
+ISIC_0009894,Anonymous,CC-0,30,anterior torso,11.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,"Melanoma Invasive, Nodular",histopathology,False,dermoscopic,True,True,male
+ISIC_0009897,Anonymous,CC-0,55,anterior torso,9.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,,histopathology,False,dermoscopic,True,False,female
+ISIC_0009905,Anonymous,CC-0,20,upper extremity,8.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,,histopathology,False,dermoscopic,True,False,male
+ISIC_0009950,Anonymous,CC-0,35,anterior torso,4.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,"Melanoma in situ, associated with a nevus",histopathology,False,dermoscopic,True,True,male
+ISIC_0010023,Anonymous,CC-0,80,upper extremity,5.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,,histopathology,False,dermoscopic,True,False,male
+ISIC_0010034,Anonymous,CC-0,50,upper extremity,5.50,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,,histopathology,False,dermoscopic,True,False,female
+ISIC_0010080,Anonymous,CC-0,45,posterior torso,3.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,,histopathology,False,dermoscopic,True,False,female
+ISIC_0010094,Anonymous,CC-0,10,anterior torso,4.50,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma in situ,,histopathology,False,dermoscopic,True,False,female
+ISIC_0010140,Anonymous,CC-0,65,posterior torso,5.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),"Melanoma, NOS",,histopathology,False,dermoscopic,True,False,male
+ISIC_0010175,Anonymous,CC-0,50,anterior torso,10.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,,histopathology,False,dermoscopic,True,False,male
+ISIC_0010225,Anonymous,CC-0,30,lower extremity,3.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,,histopathology,True,dermoscopic,True,True,female
+ISIC_0010283,Anonymous,CC-0,85,lower extremity,9.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,"Melanoma Invasive, Nevoid",histopathology,False,dermoscopic,True,True,male
+ISIC_0010350,Anonymous,CC-0,25,anterior torso,9.00,True,Malignant,Malignant melanocytic proliferations (Melanoma),Melanoma Invasive,"Melanoma Invasive, Associated with a nevus",histopathology,False,dermoscopic,True,False,female
